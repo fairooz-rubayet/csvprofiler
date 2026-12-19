@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""csvprofiler — profile a CSV file: column types, missing values,
+"""csvprofiler, profile a CSV file: column types, missing values,
 numeric statistics, top-10 values, and duplicate-row count.
 
 Stdlib only. Usage:
